@@ -1,3 +1,5 @@
+translate origin to center of canvas
+
 wraparound
 
 need a friction function (ship velocity damping)
