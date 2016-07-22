@@ -2,7 +2,7 @@ wraparound
 
 need a friction function (ship velocity damping)
 
-
+sprite base class
 
 
 
