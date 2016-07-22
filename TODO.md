@@ -1,4 +1,5 @@
-translate origin to center of canvas
+translate origin to center of canvas (and mirror on the Y-axis)
+=> `ctx.translate(canvas.width / 2, canvas.height / 2); ctx.scale(1, -1);`
 
 wraparound
 
