@@ -2,15 +2,12 @@
 1. wraparound
 1. need a friction function (ship velocity damping)
 1. inline documentation
+1. star field
 1. size canvas according to window size
 1. maximize canvas when switching to full screen
  * restore canvas size when exiting full screen
 1. debugging
  * keypress state
-1. canvas
- * align center
- * dark gray border
- * black page background
 1. audio
  * thrust 
 1. high score, initials
