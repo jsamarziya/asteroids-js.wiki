@@ -1,6 +1,7 @@
-1.  wraparound
+1. wraparound
 1. need a friction function (ship velocity damping)
 1. sprite base class
+1. inline documentation
 1. size canvas according to window size
 1. maximize canvas when switching to full screen
  * restore canvas size when exiting full screen
