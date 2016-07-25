@@ -2,7 +2,6 @@
 1. wraparound
 1. need a friction function (ship velocity damping)
 1. inline documentation
-1. star field
 1. size canvas according to window size
 1. maximize canvas when switching to full screen
  * restore canvas size when exiting full screen
@@ -12,6 +11,7 @@
  * thrust 
 1. high score, initials
  * (local storage?)
+1. twinkle star field?
 1. <s>modules?</s>
  * *AFAICT, modules are not yet supported in browsers.*
 1. <s>translate origin to center of canvas (and mirror on the Y-axis)
