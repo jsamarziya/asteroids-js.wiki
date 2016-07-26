@@ -1,4 +1,5 @@
 1. improve asteroid shape algorithm - it's a little pointy
+1. constants class?
 1. wraparound
 1. need a friction function (ship velocity damping)
 1. inline documentation
