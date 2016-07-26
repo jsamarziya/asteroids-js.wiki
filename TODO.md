@@ -1,3 +1,4 @@
+1. ship is a little too big
 1. constants class?
 1. wraparound
 1. need a friction function (ship velocity damping)
