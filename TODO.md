@@ -1,6 +1,5 @@
 1. constants class?
 1. wraparound
-1. game clock
 1. need a friction function (ship velocity damping)
 1. inline documentation
 1. size canvas according to window size
