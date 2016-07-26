@@ -1,4 +1,3 @@
-1. improve asteroid shape algorithm - it's a little pointy
 1. constants class?
 1. wraparound
 1. need a friction function (ship velocity damping)
@@ -12,6 +11,10 @@
  * thrust 
 1. high score, initials
  * (local storage?)
+1. improve asteroid shape algorithm
+ * the protrusions could be a little less pronounced on some of the shapes
+ * notches (v) are okay, but points (^) are not
+ * can we make angled notches like in the original game?
 1. twinkle star field?
 1. <s>modules?</s>
  * *AFAICT, modules are not yet supported in browsers.*
