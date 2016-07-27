@@ -10,3 +10,6 @@
 * [Making Sprite-based Games with Canvas](http://jlongster.com/Making-Sprite-based-Games-with-Canvas)
 * [Animating with javascript: from setInterval to requestAnimationFrame](https://hacks.mozilla.org/2011/08/animating-with-javascript-from-setinterval-to-requestanimationframe/)
 * [Google I/O 2011: Super Browser 2 Turbo HD Remix: Introduction to HTML5 Game Development](https://youtu.be/yEocRtn_j9s)
+
+### Asteroids
+* [Asteroids Arcade Video](https://youtu.be/WYSupJ5r2zo)
