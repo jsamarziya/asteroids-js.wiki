@@ -1,7 +1,4 @@
 1. fix Ship.update() (it doesn't use dt like it should)
-1. scale is needed in Sprite.update()
- * should we just refer to asteroids.scale? seems hinky, but do we really need more than one instance of the game? OTOH, the sprite classes are less portable/reusable if they make reference to the game singleton.
- * could pass Game instance to each sprite created. (Asteroids extends Game). Game manages all sprites.
 1. add ship speed to bullet speed when creating bullet?
 1. constants class?
 1. wraparound
@@ -14,7 +11,7 @@
  * keypress state
 1. audio
  * thrust 
-1. high score, initials
+1. scoring, extra ships, high score, initials
  * (local storage?)
 1. improve asteroid shape algorithm
  * the protrusions could be a little less pronounced on some of the shapes
