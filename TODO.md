@@ -1,4 +1,5 @@
 1. fix Ship.update() (it doesn't use dt like it should)
+1. prevent shoot autorepeat
 1. constants class?
 1. wraparound
 1. need a friction function (ship velocity damping)
