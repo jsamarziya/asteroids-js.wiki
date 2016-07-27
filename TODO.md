@@ -1,7 +1,6 @@
 1. fix Ship.update() (it doesn't use dt like it should)
 1. scale is needed in Sprite.update()
  * should we just refer to asteroids.scale? seems hinky
-1. prevent shoot autorepeat
 1. add ship speed to bullet speed when creating bullet?
 1. constants class?
 1. wraparound
