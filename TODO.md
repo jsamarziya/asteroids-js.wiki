@@ -1,6 +1,6 @@
 1. fix Ship.update() (it doesn't use dt like it should)
 1. scale is needed in Sprite.update()
- * should we just refer to asteroids.scale? seems hinky, but do we really need more than one instance of the game?
+ * should we just refer to asteroids.scale? seems hinky, but do we really need more than one instance of the game? OTOH, the sprite classes are less portable/reusable if they make reference to the game singleton.
 1. add ship speed to bullet speed when creating bullet?
 1. constants class?
 1. wraparound
