@@ -1,5 +1,6 @@
 1. wraparound
 1. Sprites need z-index property
+1. It looks like speeds need to be relative to scale
 1. add ship speed to bullet speed when creating bullet?
 1. constants class?
 1. need a friction function (ship velocity damping) (?)
