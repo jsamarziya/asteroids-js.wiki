@@ -10,6 +10,7 @@
     * all positions need to be readjusted (including star background)
     * speeds need to be relative to scale
     * bullet lifetime needs to be relative to scale 
+    * ship acceleration needs to be relative to scale (?)
 1. debugging
  * keypress state
 1. audio
