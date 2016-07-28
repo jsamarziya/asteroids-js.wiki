@@ -14,6 +14,7 @@
 1. off-screen canvas optimization?
 1. add ship speed to bullet speed when creating bullet?
 1. constants class?
+1. mrdoob stats? https://github.com/mrdoob/stats.js/
 1. need a friction function (ship velocity damping) (?)
  * if you do this, you have to base it on the directional velocity - you can't evaluate dx and dy separately
 1. debugging
