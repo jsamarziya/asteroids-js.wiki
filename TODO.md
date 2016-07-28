@@ -9,6 +9,7 @@
 1. Sprites need z-index property
 1. inline documentation
 1. paint background onto separate canvas behind game canvas?
+ * separate canvases for each z-index?
 1. add debug flag to disable metrics/fps/etc when not needed
 1. collision detection
 1. scoring, extra ships, high score, initials
