@@ -4,6 +4,7 @@
     * speeds need to be relative to scale
     * bullet lifetime needs to be relative to scale 
     * ship acceleration needs to be relative to scale (?)
+    * we may just be able to use width as the scale reference, instead of width*height, since the aspect ratio will always be fixed (4:3) (?)
 1. wraparound
 1. Sprites need z-index property
 1. inline documentation
