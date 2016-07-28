@@ -30,6 +30,7 @@
  * notches (v) are okay, but points (^) are not
  * can we make angled notches like in the original game?
 1. twinkle star field?
+ * could also make stars various colors (or shades of grey)
 1. <s>modules?</s>
  * *AFAICT, modules are not yet supported in browsers.*
 1. <s>translate origin to center of canvas (and mirror on the Y-axis)
