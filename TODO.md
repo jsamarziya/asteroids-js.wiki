@@ -10,7 +10,8 @@
 1. inline documentation
 1. collision detection
 1. scoring, extra ships, high score, initials
- * (local storage?)
+ * (local storage?) 
+1. off-screen canvas optimization?
 1. add ship speed to bullet speed when creating bullet?
 1. constants class?
 1. need a friction function (ship velocity damping) (?)
