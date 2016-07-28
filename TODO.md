@@ -1,22 +1,23 @@
-1. wraparound
-1. Sprites need z-index property
-1. add ship speed to bullet speed when creating bullet?
-1. constants class?
-1. need a friction function (ship velocity damping) (?)
- * if you do this, you have to base it on the directional velocity - you can't evaluate dx and dy separately
-1. inline documentation
 1. size canvas according to window size
  * issues:
     * all positions need to be readjusted (including star background)
     * speeds need to be relative to scale
     * bullet lifetime needs to be relative to scale 
     * ship acceleration needs to be relative to scale (?)
+1. wraparound
+1. Sprites need z-index property
+1. inline documentation
+1. collision detection
+1. scoring, extra ships, high score, initials
+ * (local storage?)
+1. add ship speed to bullet speed when creating bullet?
+1. constants class?
+1. need a friction function (ship velocity damping) (?)
+ * if you do this, you have to base it on the directional velocity - you can't evaluate dx and dy separately
 1. debugging
  * keypress state
 1. audio
  * thrust 
-1. scoring, extra ships, high score, initials
- * (local storage?)
 1. improve asteroid shape algorithm
  * the protrusions could be a little less pronounced on some of the shapes
  * notches (v) are okay, but points (^) are not
