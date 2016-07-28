@@ -1,14 +1,14 @@
 1. wraparound
 1. Sprites need z-index property
-1. It looks like speeds need to be relative to scale
 1. add ship speed to bullet speed when creating bullet?
 1. constants class?
 1. need a friction function (ship velocity damping) (?)
  * if you do this, you have to base it on the directional velocity - you can't evaluate dx and dy separately
 1. inline documentation
 1. size canvas according to window size
-1. maximize canvas when switching to full screen
- * restore canvas size when exiting full screen
+ * issues:
+    * all positions need to be readjusted (including star background)
+    * speeds need to be relative to scale
 1. debugging
  * keypress state
 1. audio
