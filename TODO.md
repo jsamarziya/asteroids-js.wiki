@@ -21,6 +21,7 @@
 1. debugging
  * keypress state
 1. audio
+ * http://www.freesound.org/
  * thrust 
 1. improve asteroid shape algorithm
  * the protrusions could be a little less pronounced on some of the shapes
