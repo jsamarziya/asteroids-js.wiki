@@ -1,4 +1,3 @@
-1. wraparound
 1. Sprites need z-index property
 1. inline documentation
 1. should we disable default event action for every game key?
