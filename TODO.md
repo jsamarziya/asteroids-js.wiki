@@ -1,9 +1,10 @@
+1. collision detection
+ * could do simple circle collision check to get a rough idea if two sprites may be colliding, then if the circles collide, a more exact check
 1. Sprites need z-index property
 1. should we disable default event action for every game key?
 1. paint background onto separate canvas behind game canvas?
  * separate canvases for each z-index?
 1. add debug flag to disable metrics/fps/etc when not needed
-1. collision detection
 1. scoring, extra ships, high score, initials
  * (local storage?) 
 1. off-screen canvas optimization?
