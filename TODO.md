@@ -1,3 +1,4 @@
+1. Add makefile for subtree management
 1. collision detection
  * could do simple circle collision check to get a rough idea if two sprites may be colliding, then if the circles collide, a more exact check
  * these shapes aren't convex polygons, so using SAT would seem to be problematic. However, if we treat the shapes as collections of convext polygons, maybe then we can use SAT?
