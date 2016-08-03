@@ -1,5 +1,4 @@
 1. Sprites need z-index property
-1. inline documentation
 1. should we disable default event action for every game key?
 1. paint background onto separate canvas behind game canvas?
  * separate canvases for each z-index?
