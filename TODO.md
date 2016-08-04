@@ -11,6 +11,7 @@
  * (local storage?) 
 1. off-screen canvas optimization?
 1. add ship speed to bullet speed when creating bullet?
+1. npm?
 1. constants class?
  * not sure it works out. many constants are really meant to be private to a given class (if only we could do that). also, some constants are generic game constants, and some are specific to asteroids.
 1. mrdoob stats? https://github.com/mrdoob/stats.js/
