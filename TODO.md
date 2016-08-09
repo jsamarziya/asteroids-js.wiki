@@ -1,7 +1,3 @@
-1. collision detection
- * could do simple circle collision check to get a rough idea if two sprites may be colliding, then if the circles collide, a more exact check
- * these shapes aren't convex polygons, so using SAT would seem to be problematic. However, if we treat the shapes as collections of convext polygons, maybe then we can use SAT?
-1. Sprites need z-index property
 1. should we disable default event action for every game key?
 1. paint background onto separate canvas behind game canvas?
  * separate canvases for each z-index?
@@ -21,6 +17,8 @@
 1. audio
  * http://www.freesound.org/
  * thrust 
+1. Sprites need z-index property
+ * not a high priority since we don't seem to have a use case for overlapping sprites
 1. improve asteroid shape algorithm
  * the protrusions could be a little less pronounced on some of the shapes
  * notches (v) are okay, but points (^) are not
