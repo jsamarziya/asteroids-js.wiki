@@ -1,10 +1,12 @@
 1. should we disable default event action for every game key?
 1. paint background onto separate canvas behind game canvas?
  * separate canvases for each z-index?
+ * probably want to get some metrics in place to see if it actually improves performance
 1. add debug flag to disable metrics/fps/etc when not needed
 1. scoring, extra ships, high score, initials
  * (local storage?) 
 1. off-screen canvas optimization?
+ * probably want to get some metrics in place to see if it actually improves performance
 1. add ship speed to bullet speed when creating bullet?
 1. npm (or some other packaging tool)?
 1. constants class?
