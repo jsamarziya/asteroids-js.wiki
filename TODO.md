@@ -1,3 +1,5 @@
+1. bullets can pass right through small targets
+ * need to consider the space the bullet travels through during dt
 1. should we disable default event action for every game key?
 1. paint background onto separate canvas behind game canvas?
  * separate canvases for each z-index?
