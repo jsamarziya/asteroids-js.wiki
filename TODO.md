@@ -1,7 +1,5 @@
 1. bullets can pass right through small targets
  * need to consider the space the bullet travels through during dt
-1. event system? 
- * (bullet created, asteroid created, asteroid destroyed, etc)
 1. set RPM of each child asteroid so as to conserve angular momentum?
 1. hyperspace function
 1. keyup events should ignore modifiers to prevent lockdown problems (e.g. left down, shift, left up leads to continuous left turn)
