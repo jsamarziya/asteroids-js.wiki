@@ -26,8 +26,6 @@
 1. audio
  * http://www.freesound.org/
  * thrust 
-1. Sprites need z-index property
- * not a high priority since we don't seem to have a use case for overlapping sprites
 1. improve asteroid shape algorithm
  * the protrusions could be a little less pronounced on some of the shapes
  * notches (v) are okay, but points (^) are not
