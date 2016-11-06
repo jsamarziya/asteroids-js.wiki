@@ -1,5 +1,9 @@
 1. bullets can pass right through small targets
  * need to consider the space the bullet travels through during dt
+1. overlay: find a good font, or draw vector numbers
+1. Check for clear area before creating ship
+1. When creating asteroids, do we need to check for clearance to ship, or can we drop a rock right on it?
+1. add ship explosion graphics
 1. set RPM of each child asteroid so as to conserve angular momentum?
 1. hyperspace function
 1. keyup events should ignore modifiers to prevent lockdown problems (e.g. left down, shift, left up leads to continuous left turn)
@@ -9,7 +13,7 @@
  * separate canvases for each z-index?
  * probably want to get some metrics in place to see if it actually improves performance
 1. add debug flag to disable metrics/fps/etc when not needed
-1. scoring, extra ships, high score, initials
+1. ~~scoring~~, extra ships, high score, initials
  * (local storage?) 
 1. off-screen canvas optimization?
  * probably want to get some metrics in place to see if it actually improves performance
