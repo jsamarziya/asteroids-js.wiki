@@ -1,6 +1,7 @@
 1. bullets can pass right through small targets
  * need to consider the space the bullet travels through during dt
 1. overlay: find a good font, or draw vector numbers
+1. asteroid minimum speed is too slow
 1. Check for clear area before creating ship
 1. When creating asteroids, do we need to check for clearance to ship, or can we drop a rock right on it?
 1. add ship explosion graphics
