@@ -1,5 +1,6 @@
 1. bullets can pass right through small targets
  * need to consider the space the bullet travels through during dt
+1. add keyPress event handling to Key (combination of keyDown followed by keyUp) to allow proper handling of events that should be triggered by a release of a key
 1. overlay: find a good font, or draw vector numbers
 1. asteroid minimum speed is too slow
  * also, child asteroids should not overlap so much at creation point
