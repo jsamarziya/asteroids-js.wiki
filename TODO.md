@@ -1,6 +1,6 @@
 1. bullets can pass right through small targets
  * need to consider the space the bullet travels through during dt
-1. add keyPress event handling to Key (combination of keyDown followed by keyUp) to allow proper handling of events that should be triggered by a release of a key
+1. fix collision checking for objects that are on borders of playfield (need multiple hit regions and bounding regions?)
 1. overlay: find a good font, or draw vector numbers
 1. asteroid minimum speed is too slow
  * also, child asteroids should not overlap so much at creation point
@@ -8,8 +8,6 @@
 1. When creating asteroids, do we need to check for clearance to ship, or can we drop a rock right on it?
 1. add ship explosion graphics
 1. set RPM of each child asteroid so as to conserve angular momentum?
-1. hyperspace function
-1. keyup events should ignore modifiers to prevent lockdown problems (e.g. left down, shift, left up leads to continuous left turn)
 1. UFOs
 1. should we disable default event action for every game key?
 1. paint background onto separate canvas behind game canvas?
