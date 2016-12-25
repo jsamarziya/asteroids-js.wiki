@@ -1,6 +1,6 @@
 1. bullets can pass right through small targets
  * need to consider the space the bullet travels through during dt
- * maybe the bounding region needs to be a line - i.e. the bullet has a "tail". But does the tail length vary with dt?
+ * maybe the bounding region needs to be a line - i.e. the bullet has a "tail". But does the tail length vary with dt? But maybe we can cheat and make the length based on reference dt?
 1. fix collision checking for objects that are on borders of playfield (need multiple hit regions and bounding regions?)
 1. overlay: find a good font, or draw vector numbers
 1. asteroid minimum speed is too slow
