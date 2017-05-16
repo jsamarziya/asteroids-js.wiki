@@ -31,7 +31,8 @@
     * keypress state
 1. audio
     * http://www.freesound.org/
-    * thrust 
+    * https://opengameart.org/
+    * thrust/fire/asteroid explosion/ship explosion/new ship/hyperspace/ufo/pause
 1. improve asteroid shape algorithm
     * the protrusions could be a little less pronounced on some of the shapes
     * notches (v) are okay, but points (^) are not
