@@ -44,3 +44,4 @@
 1. <s>translate origin to center of canvas (and mirror on the Y-axis)
 i.e. `ctx.translate(canvas.width / 2, canvas.height / 2); ctx.scale(1, -1);`</s>
     * *I tried this but I'm not sure I like this better than the default coordinate system.*
+1. Add in-game credits page
