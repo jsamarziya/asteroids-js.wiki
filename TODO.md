@@ -32,7 +32,7 @@
 1. audio
     * http://www.freesound.org/
     * https://opengameart.org/
-    * thrust/fire/asteroid explosion/ship explosion/new ship/hyperspace/ufo/pause
+    * <s>thrust</s>/<s>fire</s>/<s>asteroid explosion</s>/<s>ship explosion</s>/new ship/hyperspace/ufo/<s>pause</s>
 1. improve asteroid shape algorithm
     * the protrusions could be a little less pronounced on some of the shapes
     * notches (v) are okay, but points (^) are not
